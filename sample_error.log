@@ -1,0 +1,100 @@
+﻿[Sat Apr 11 03:01:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:02:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:03:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:04:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:05:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:06:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:07:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:08:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:09:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:10:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:11:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:12:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:13:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:14:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:15:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:16:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:17:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:18:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:19:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:20:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:21:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:22:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:23:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:24:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:25:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:26:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:27:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:28:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:29:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:30:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:31:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:32:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:33:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:34:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:35:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:36:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:37:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:38:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:39:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:40:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:41:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:42:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:43:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:44:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:45:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:46:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:47:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:48:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:49:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:50:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:51:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:52:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:53:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:54:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:55:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:56:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:57:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:58:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:59:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:00:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:01:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:02:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:03:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:04:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:05:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:06:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:07:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:08:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:09:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:10:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:11:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:12:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:13:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:14:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:15:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:16:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:17:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:18:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:19:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:20:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:21:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:22:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:23:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:24:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:25:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:26:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:27:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:28:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:29:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:30:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:31:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:32:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:33:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:34:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:35:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:36:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
+[Sat Apr 11 03:37:00.123456 2026] [warn] [client 192.168.1.10] Client denied by server configuration
+[Sat Apr 11 03:38:00.123456 2026] [notice] [client 10.0.0.5] PHP warning: undefined variable
+[Sat Apr 11 03:39:00.123456 2026] [info] [client 172.16.0.3] Connection reset by peer
+[Sat Apr 11 03:40:00.123456 2026] [error] [client 127.0.0.1] File does not exist: /var/www/html/missing.html
